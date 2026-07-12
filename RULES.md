@@ -1,4 +1,4 @@
-# ⛳ Code Golf Dual (Date Night): Language Learning Game
+# ⛳ Code Golf Dual (or Date Night): Language Learning Game
 
 Welcome to our Code Golf Dual repository! We use "Code Golf" (solving programming puzzles with the fewest characters possible) as a competitive, timed game to learn **[PROGRAMMING LANGUAGE]**. 
 
